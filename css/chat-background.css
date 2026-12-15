@@ -1,0 +1,54 @@
+/* Keep the uploaded image behind both the conversation and bottom controls. */
+.conversation-wrap {
+  background-image: linear-gradient(rgba(8, 12, 22, .30), rgba(8, 12, 22, .30)),
+                    url('../images/chat-background.jpg');
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.conversation { background: transparent; }
+
+/* Bottom panel uses the same image with a strong dark overlay for readability. */
+.control-panel {
+  background-image: linear-gradient(rgba(10, 14, 22, .88), rgba(10, 14, 22, .92)),
+                    url('../images/chat-background.jpg');
+  background-position: center bottom;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: #10141d;
+}
+
+/* Make typed text, caret and placeholder visible on the dark panel. */
+.text-row input {
+  color: #f8fafc !important;
+  caret-color: #ffffff;
+  background: rgba(28, 34, 46, .96) !important;
+  border-color: #374151 !important;
+  position: relative;
+  z-index: 5;
+  pointer-events: auto;
+  user-select: text;
+}
+.text-row input::placeholder { color: #9ca3af; opacity: 1; }
+.text-row input:focus {
+  color: #ffffff !important;
+  border-color: #60a5fa !important;
+  outline: 2px solid rgba(96, 165, 250, .25);
+  outline-offset: 1px;
+}
+.language-row select,
+.direction-btn {
+  color: #e5e7eb;
+  background: rgba(28, 34, 46, .96);
+  border-color: #374151;
+}
+.direction-btn.active {
+  color: #bfdbfe;
+  background: rgba(37, 99, 235, .28);
+  border-color: #60a5fa;
+}
+.swap-btn {
+  color: #bfdbfe;
+  background: rgba(28, 34, 46, .96);
+  border-color: #374151;
+}

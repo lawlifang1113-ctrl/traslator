@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(ebot_config\.ini|ebot_config\.ini\.txt|README\.md)$">
+  Require all denied
+</FilesMatch>
